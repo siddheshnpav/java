@@ -1,0 +1,265 @@
+{
+	"info": {
+		"_postman_id": "ac41cf49-fcec-4a1c-8f02-72ccf1d0348d",
+		"name": "Secure RDP",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27874858",
+		"_collection_link": "https://planetary-equinox-319022.postman.co/workspace/EDR~11454086-2f3d-47c5-af25-1b1f6cd6b293/collection/27874858-ac41cf49-fcec-4a1c-8f02-72ccf1d0348d?action=share&source=collection_link&creator=27874858"
+	},
+	"item": [
+		{
+			"name": "applugin",
+			"item": [
+				{
+					"name": "SendMail",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "2f441d5356402b160a045152001d662a6c56471606030435510a4902305c3420350b16010d14023f3865452201607c200435367762666e4143165c4277127d4c310b124a5b147a51174e0a092245350b3807184b56587142334106112c5c7f0d3b0b510f155b2f111a4a0e527f12665e61514a120701794a515b",
+							"options": {
+								"raw": {
+									"language": "text"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.100.56:3070/api/v1/applugin/Send_Approval_mail",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"100",
+								"56"
+							],
+							"port": "3070",
+							"path": [
+								"api",
+								"v1",
+								"applugin",
+								"Send_Approval_mail"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Approval_Status",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "65455700130478",
+							"options": {
+								"raw": {
+									"language": "text"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.100.56:3070/api/v1/applugin/Approval_Status/",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"100",
+								"56"
+							],
+							"port": "3070",
+							"path": [
+								"api",
+								"v1",
+								"applugin",
+								"Approval_Status",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "send Notification",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"data\": \"284a0c464b167a49360b5b3469006547625d2365101862061c44051c347e241f310d15010816775b461155416107684b714445575346270e076b0d1339593f171d090a46100e622612480811237a735e711b024f547921081b4f02151f513c177152456f534c2d0a1e62041128572416364a4b01575921021f790d1435423401204a5d01565c2112145308153d513a1a3206561272532d0a1a4a42133e5d735e710117625650320e00554e4a730161417d595f151c057945411654527d1222173f0e2e737350320e00554e4a730168407d5954150a1a715b43085946731c73163f1a044c56516251516441416507735e710c0b515f5b224949045d426204644464505e131049\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{live}}/api/v1/auth/sendNotification",
+					"host": [
+						"{{live}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"sendNotification"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ApprovalStatus",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://approvalrules.npav.net/api/v1/auth/ApprovalStatus/715f55007c64123f421f4f52",
+					"protocol": "https",
+					"host": [
+						"approvalrules",
+						"npav",
+						"net"
+					],
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"ApprovalStatus",
+						"715f55007c64123f421f4f52"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "listOFApprovedMachines",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://192.168.100.56:3070/api/v1/auth/listOFApprovedMachines/E-7D804515DF",
+					"protocol": "http",
+					"host": [
+						"192",
+						"168",
+						"100",
+						"56"
+					],
+					"port": "3070",
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"listOFApprovedMachines",
+						"E-7D804515DF"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "verify User",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3070/api/v1/auth/verify/jAg139R",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3070",
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"verify",
+						"jAg139R"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "hex decription",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    // \"key\":\"Tfs#76@ss&kpE0Qn\",\r\n    \"key\":\"Shg#24@ks&lpQ0Qr\",\r\n    \"plainText\": \"624b4300160274483d763e24600972\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://approvalrules.npav.net/api/v1/EncDec/hex/decryption",
+					"protocol": "https",
+					"host": [
+						"approvalrules",
+						"npav",
+						"net"
+					],
+					"path": [
+						"api",
+						"v1",
+						"EncDec",
+						"hex",
+						"decryption"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "hex Encryption",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    // \"key\": \"Tfs#76@ss&kpE0Qn\",\r\n    \"key\": \"Shg#24@ks&lpQ0Qr\",\r\n    \"data\": {\r\n        \"key\": \"E-7D804515DF\",\r\n        \"mobileNumber\": \"7057910799\",\r\n        \"targetMachineName\": \"MandarJ\",\r\n        \"selfMachineName\": \"LaxmamDhaygude\",\r\n        \"email_address\": \"dhaygudelakhan11@gmail.com\",\r\n        \"ipAddress\": \"103.186.19.208\",\r\n        \"selfIPAdress\":\"192.1368.100.56\",\r\n        \"dlrcode\": \"B-147\",\r\n        \"dlrmob\": \"1234567890\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://approvalrules.npav.net/api/v1/EncDec/hex/encryption",
+					"protocol": "https",
+					"host": [
+						"approvalrules",
+						"npav",
+						"net"
+					],
+					"path": [
+						"api",
+						"v1",
+						"EncDec",
+						"hex",
+						"encryption"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
