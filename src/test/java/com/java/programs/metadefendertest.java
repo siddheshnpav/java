@@ -37,7 +37,15 @@ public class metadefendertest {
         int minutes = (totalSeconds % 3600) / 60;
         int seconds = totalSeconds % 60;
 
-        System.out.println(hours + " Hours " + minutes + " Minutes " + seconds + " Seconds");
+        if(hours!=0){
+            System.out.println(hours + " Hours " + minutes + " Minutes " + seconds + " Seconds");
+
+        }else{
+
+             System.out.println(minutes + " Minutes " + seconds + " Seconds");
+        }
+
+        
 
     }
 }

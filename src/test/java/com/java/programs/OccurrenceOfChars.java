@@ -15,7 +15,7 @@ public class OccurrenceOfChars {
 
             if (map.containsKey(c)) {
 
-                map.put(c, map.getOrDefault(c,0)+1);
+                map.put(c, map.getOrDefault(c, 0) + 1);
             }
 
             else {
@@ -25,40 +25,40 @@ public class OccurrenceOfChars {
 
         }
 
-        for(Map.Entry<Character,Integer> entry:map.entrySet()){
+        for (Map.Entry<Character, Integer> entry : map.entrySet()) {
 
-            System.out.println(entry.getKey()+"---"+entry.getValue());
+            System.out.println(entry.getKey() + "---" + entry.getValue());
         }
 
         System.out.println("--------------------------------");
 
         String str2 = "India is my country i love my India";
 
-        Map<String,Integer> hMap = new HashMap<String,Integer>();
+        Map<String, Integer> hMap = new HashMap<String, Integer>();
 
         String words[] = str2.split(" ");
 
-        for(String word : words){
+        for (String word : words) {
 
-            if(hMap.containsKey(word)){
+            if (hMap.containsKey(word)) {
 
-                hMap.put(word, hMap.get(word)+1);
-            }else{
+                hMap.put(word, hMap.get(word) + 1);
+            } else {
 
                 hMap.put(word, 1);
             }
         }
 
-        for(Map.Entry<String,Integer> hEntry:hMap.entrySet()){
+        for (Map.Entry<String, Integer> hEntry : hMap.entrySet()) {
 
-            System.out.println(hEntry.getKey()+"-----"+hEntry.getValue());
+            System.out.println(hEntry.getKey() + "-----" + hEntry.getValue());
         }
 
         System.out.println("-----------------------------------");
 
-        for(String s : hMap.keySet()){
+        for (String s : hMap.keySet()) {
 
-            System.out.println(s+"---"+hMap.get(s));
+            System.out.println(s + "---" + hMap.get(s));
         }
     }
 }

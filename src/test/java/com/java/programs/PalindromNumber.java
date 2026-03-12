@@ -6,11 +6,7 @@ public class PalindromNumber {
 
     int n =121;
 
-    
-
-
-
-    @Test
+   @Test
    void testPalindrom(){
 
     System.out.println(isPalindrom(n));

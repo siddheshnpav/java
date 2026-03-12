@@ -19,6 +19,10 @@ public class HashMapEg {
             }
         }
 
+        System.out.println("---Using forEach");
+        map.forEach((key,value)-> System.out.println(key +"-->"+value));
+
+        System.out.println("---Using KeySet()");
         for(String key : map.keySet()){
 
             System.out.println(key);
